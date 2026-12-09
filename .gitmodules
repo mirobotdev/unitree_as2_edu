@@ -1,0 +1,12 @@
+[submodule "upstream/unitree_mujoco"]
+	path = upstream/unitree_mujoco
+	url = https://github.com/unitreerobotics/unitree_mujoco
+	branch = main
+[submodule "upstream/unitree_rl_mjlab"]
+	path = upstream/unitree_rl_mjlab
+	url = https://github.com/unitreerobotics/unitree_rl_mjlab
+	branch = main
+[submodule "upstream/unitree_ros"]
+	path = upstream/unitree_ros
+	url = https://github.com/unitreerobotics/unitree_ros
+	branch = master
