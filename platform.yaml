@@ -71,7 +71,7 @@ components:
     source: https://github.com/unitreerobotics/unitree_rl_mjlab
     branch: main
     include: submodule
-    upstream_commit: 2d393b4a0b12fa03df4abe09fe63fa45c31675b3
+    upstream_commit: 9a8e1313c762e7f21ca9543950c8323a7d24e230
     license: Apache-2.0
   - name: unitree_ros
     role: robot_description   # ROS 1; contains robots/as2_description and robots/as2w_description
@@ -80,5 +80,5 @@ components:
     source: https://github.com/unitreerobotics/unitree_ros
     branch: master
     include: submodule
-    upstream_commit: 9f64f72886f224f1b9fb040aac9fa80c68864c99
+    upstream_commit: 42af0795621533717003885bdcbe1c88266a1ce4
     license: BSD-3-Clause
